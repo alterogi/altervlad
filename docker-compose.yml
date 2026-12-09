@@ -6,6 +6,7 @@ name: altervlad
 services:
   altervlad:
     build: .
+    image: altervlad-altervlad:20260831
     container_name: altervlad
     restart: unless-stopped
     env_file: .env
